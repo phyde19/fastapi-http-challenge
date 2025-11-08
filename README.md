@@ -1,3 +1,9 @@
+# FastAPI feature challenge - HTTP logging in interactive docs page
+
+Can we add a feature to the fastapi interactive docs that displays the literal http request and response text? 
+
+I mean probably. Actually yes. That's what we're gonna do. 
+
 <p align="center">
   <a href="https://fastapi.tiangolo.com"><img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" alt="FastAPI"></a>
 </p>
